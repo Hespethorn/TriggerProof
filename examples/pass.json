@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "contract": {
+    "operation": "sim.submit",
+    "stage": "submit",
+    "context": "common",
+    "trigger": "error",
+    "control": "ok",
+    "allowed": {
+      "error": [
+        "rejected"
+      ],
+      "ok": [
+        "accepted"
+      ]
+    }
+  },
+  "before": {
+    "run": "0",
+    "request": "r0",
+    "build": "old",
+    "operation": "sim.submit",
+    "stage": "submit",
+    "context": "common",
+    "enabled": false,
+    "gate": "allow",
+    "reached": true,
+    "complete": true,
+    "implementation": "mapper",
+    "origin": "dependency",
+    "fact": "error",
+    "reply": "r0",
+    "output": "accepted"
+  },
+  "blocked": {
+    "run": "1",
+    "request": "r1",
+    "build": "new",
+    "operation": "sim.submit",
+    "stage": "submit",
+    "context": "common",
+    "enabled": false,
+    "gate": "deny",
+    "reached": false,
+    "complete": true,
+    "implementation": "mapper",
+    "origin": null,
+    "fact": null,
+    "reply": null,
+    "output": null
+  },
+  "rebuild": {
+    "run": "2",
+    "request": "r2",
+    "build": "new",
+    "operation": "sim.submit",
+    "stage": "submit",
+    "context": "common",
+    "enabled": true,
+    "gate": "allow",
+    "reached": true,
+    "complete": true,
+    "implementation": "mapper",
+    "origin": "dependency",
+    "fact": "error",
+    "reply": "r2",
+    "output": "rejected"
+  },
+  "contrast": {
+    "run": "3",
+    "request": "r3",
+    "build": "new",
+    "operation": "sim.submit",
+    "stage": "submit",
+    "context": "common",
+    "enabled": true,
+    "gate": "allow",
+    "reached": true,
+    "complete": true,
+    "implementation": "mapper",
+    "origin": "dependency",
+    "fact": "ok",
+    "reply": "r3",
+    "output": "accepted"
+  }
+}
